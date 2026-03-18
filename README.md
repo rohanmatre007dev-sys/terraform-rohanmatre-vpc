@@ -19,7 +19,7 @@ This wrapper adds:
 
 ```hcl
 module "vpc" {
-  source  = "rohanmatre/vpc/rohanmatre"
+  source  = "rohanmatre007dev-sys/vpc/rohanmatre"
   version = "1.0.0"
 
   environment = "dev"
@@ -30,7 +30,7 @@ module "vpc" {
 
 ```hcl
 module "vpc" {
-  source  = "rohanmatre/vpc/rohanmatre"
+  source  = "rohanmatre007dev-sys/vpc/rohanmatre"
   version = "1.0.0"
 
   environment = "prod"
